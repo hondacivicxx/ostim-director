@@ -44,6 +44,7 @@ In `Documents/My Games/Skyrim Special Edition/SKSE/`:
 ## Known limits
 - No AE (1.6+) or VR.
 - Some ENB presets hide the blur-type transitions. Fades always work.
+- Not tested on keyboard setup, I'm using a gamepad.
 
 ## Build
 Linux, clang-cl, [CommonLibSSE-NG](https://github.com/CharmedBaryon/CommonLibSSE-NG) and an
