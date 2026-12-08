@@ -21,6 +21,12 @@ Everything is done in game, in a small window next to OStim's menu. Gamepad or k
 - Cameras follow the first actor and their size, so a video works anywhere with anyone
 - Videos are JSON files outside your saves, easy to share
 
+## Menu Look
+<img width="1920" height="1080" alt="menu-1-videos" src="https://github.com/user-attachments/assets/bf1dcae4-e643-4929-8a63-9837e3eff54d" />
+<img width="1920" height="1080" alt="menu-2-video" src="https://github.com/user-attachments/assets/c7c832b0-1f80-4754-906e-c1ebbed5273c" />
+<img width="1920" height="1080" alt="menu-3-animation" src="https://github.com/user-attachments/assets/63d7d8c7-7bde-4d72-b925-07fac3f41e47" />
+<img width="1920" height="1080" alt="menu-5-camera" src="https://github.com/user-attachments/assets/572d912a-c29d-450f-9cb3-d5c8efc5e270" />
+
 ## Requirements
 - Skyrim SE **1.5.97** (AE content is fine, game version 1.6+ is not)
 - [SKSE64](https://skse.silverlock.org/)
