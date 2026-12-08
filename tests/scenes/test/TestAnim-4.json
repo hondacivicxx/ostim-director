@@ -1,0 +1,37 @@
+{
+ "name": "Test Anim",
+ "length": 2,
+ "navigations": [
+  {
+   "destination": "TestAnim-5",
+   "description": "Next(climax)"
+  },
+  {
+   "destination": "TestAnim-3",
+   "description": "Back"
+  },
+  {
+   "destination": "TestHub",
+   "description": "Return"
+  }
+ ],
+ "speeds": [
+  {
+   "animation": "a"
+  },
+  {
+   "animation": "b"
+  },
+  {
+   "animation": "c"
+  }
+ ],
+ "actors": [
+  {
+   "intendedSex": "male"
+  },
+  {
+   "intendedSex": "female"
+  }
+ ]
+}

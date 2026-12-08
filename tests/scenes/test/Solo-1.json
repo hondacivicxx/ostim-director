@@ -1,0 +1,22 @@
+{
+ "name": "Solo",
+ "length": 2,
+ "navigations": [
+  {
+   "destination": "TestHub",
+   "description": "Return"
+  }
+ ],
+ "speeds": [
+  {
+   "animation": "s"
+  },
+  {
+   "animation": "s2"
+  }
+ ],
+ "actors": [
+  {},
+  {}
+ ]
+}

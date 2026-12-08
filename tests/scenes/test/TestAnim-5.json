@@ -1,0 +1,17 @@
+{
+ "name": "Test Anim",
+ "length": 2.1,
+ "destination": "TestAnim-4",
+ "speeds": [
+  {
+   "animation": "x"
+  }
+ ],
+ "actors": [
+  {},
+  {}
+ ],
+ "tags": [
+  "transition"
+ ]
+}

@@ -1,0 +1,5 @@
+build/
+build-tests/
+*.pdb
+__pycache__/
+release/

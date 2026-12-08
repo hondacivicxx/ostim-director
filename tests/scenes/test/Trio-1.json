@@ -1,0 +1,15 @@
+{
+ "name": "Trio",
+ "length": 2,
+ "navigations": [],
+ "speeds": [
+  {
+   "animation": "t"
+  }
+ ],
+ "actors": [
+  {},
+  {},
+  {}
+ ]
+}
